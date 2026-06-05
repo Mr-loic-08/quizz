@@ -1,0 +1,15 @@
+export const COLORS = {
+  bg: '#07070d',
+  panel: '#12131d',
+  panelAlt: '#171828',
+  line: 'rgba(255,255,255,0.09)',
+  text: '#f5f2ff',
+  muted: '#a9a2bf',
+  pink: '#d62976',
+  purple: '#962fbf',
+  orange: '#fa7e1e',
+  yellow: '#feda75',
+  blue: '#4f5bd5',
+  green: '#2fe59d',
+  red: '#ff5d7a',
+};
